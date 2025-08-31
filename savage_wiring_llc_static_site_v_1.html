@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Savage Wiring LLC | Upstate SC Electrician</title>
+  <meta name="description" content="Savage Wiring LLC — Licensed & Trusted electrician serving the Upstate. Residential & commercial service calls, panel upgrades, EV chargers, lighting, and more." />
+  <meta property="og:title" content="Savage Wiring LLC — Upstate SC Electrician" />
+  <meta property="og:description" content="Licensed & Trusted. Call 864-401-1948 for a free quote." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/photos/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Swiper (carousel) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+    .container { max-width: 1200px; }
+    .grid-auto-fit { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .brand-green { color: #5DB13D; }
+    .bg-brand-green { background-color: #5DB13D; }
+    .gallery-img { width: 100%; height: 420px; object-fit: cover; border-radius: 0.75rem; border: 1px solid rgb(229 231 235); }
+    /* Sticky mobile CTA */
+    .mobile-cta { position: sticky; bottom: 0; z-index: 40; }
+  </style>
+</head>
+<body class="bg-neutral-50 text-neutral-900">
+  <!-- Top Bar -->
+  <div class="bg-black text-white text-sm">
+    <div class="container mx-auto px-4 py-2 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p class="font-semibold">Licensed & Trusted • Serving the Upstate</p>
+      <div class="flex items-center gap-4">
+        <a href="tel:+18644011948" class="underline underline-offset-4">Call: (864) 401-1948</a>
+        <a href="mailto:savagewiringllc@gmail.com" class="underline underline-offset-4">Email</a>
+        <a href="https://www.facebook.com/p/Savage-Wiring-LLC-61577195072741/" target="_blank" rel="noopener" class="underline underline-offset-4">Facebook</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="relative overflow-hidden bg-black">
+    <div class="absolute inset-0 opacity-15 pointer-events-none" aria-hidden="true">
+      <!-- subtle lightning zigzag background -->
+      <svg viewBox="0 0 1200 400" class="w-full h-full" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#5DB13D"/>
+            <stop offset="1" stop-color="#a6e07f"/>
+          </linearGradient>
+        </defs>
+        <path d="M0 320 L200 260 L340 300 L520 220 L720 260 L900 200 L1200 260" fill="none" stroke="url(#g)" stroke-width="24" opacity=".5"/>
+      </svg>
+    </div>
+    <div class="relative container mx-auto px-4 py-20 sm:py-28 text-center">
+      <img src="/photos/logo.png" alt="Savage Wiring LLC Logo" class="mx-auto w-72 sm:w-96" />
+      <h1 class="mt-6 text-4xl sm:text-5xl font-extrabold leading-tight text-white">Savage Wiring LLC</h1>
+      <p class="mt-4 text-lg sm:text-xl text-neutral-300 max-w-2xl mx-auto">Residential & commercial electrical work done right the first time. From panel upgrades and EV chargers to lighting, troubleshooting, and remodels.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="tel:+18644011948" class="inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold bg-brand-green text-black shadow hover:opacity-90 transition">Call (864) 401-1948</a>
+        <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold bg-neutral-900 text-white ring-1 ring-white/20 hover:bg-neutral-800 transition">Request a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services with icons -->
+  <section id="services" class="bg-white">
+    <div class="container mx-auto px-4 py-16">
+      <h2 class="text-3xl font-extrabold brand-green">Services</h2>
+      <div class="mt-8 grid gap-6 grid-auto-fit">
+        <!-- Card -->
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- panel icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M6 3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H6zm2 4h8v2H8V7zm0 4h8v2H8v-2zm0 4h5v2H8v-2z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Service Upgrades</h3>
+            <p class="text-neutral-600 mt-1">Main panel replacements, sub-panels, breakers, surge protection.</p>
+          </div>
+        </article>
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- home wiring icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M12 3 3 10h2v10h6V14h2v6h6V10h2L12 3z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Full Home Rewires</h3>
+            <p class="text-neutral-600 mt-1">Safety-focused rewiring to modern standards and capacity.</p>
+          </div>
+        </article>
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- camera icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M12 7a5 5 0 1 1 0 10A5 5 0 0 1 12 7zm8-2h-3.17l-1.41-1.41A2 2 0 0 0 13.99 3H9.99a2 2 0 0 0-1.41.59L7.17 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Security Camera Installs</h3>
+            <p class="text-neutral-600 mt-1">Clean mounting, cable routing, and setup for surveillance systems.</p>
+          </div>
+        </article>
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- lighting icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M9 21h6l-1-4h2l-3-7h2L9 3v7h2l-2 7h2l-1 4z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Commercial Lighting</h3>
+            <p class="text-neutral-600 mt-1">High-bay, office, exterior security, and energy-saving retrofits.</p>
+          </div>
+        </article>
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- generator icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M4 7h16a2 2 0 0 1 2 2v8H2V9a2 2 0 0 1 2-2zm4 3v6h2v-6H8zm6 0v6h2v-6h-2zM2 19h20v2H2z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Back Up Power</h3>
+            <p class="text-neutral-600 mt-1">Generators, interlocks, transfer switches, dedicated backup loads.</p>
+          </div>
+        </article>
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- charger icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M11 21v-6H8l5-10v6h3l-5 10z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">EV Charger Installations</h3>
+            <p class="text-neutral-600 mt-1">Level 2 chargers, dedicated circuits, permits & code compliance.</p>
+          </div>
+        </article>
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- bulb icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M9 21h6v-2H9v2zm3-19a7 7 0 0 0-4 12.9V17h8v-2.1A7 7 0 0 0 12 2z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Lighting & Fixtures</h3>
+            <p class="text-neutral-600 mt-1">Recessed lighting, fans, smart switches, exterior security.</p>
+          </div>
+        </article>
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- tools icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M7 2l2 2-2 2-2-2 2-2zm10 0l2 2-7 7-2-2 7-7zM3 14l5-5 2 2-5 5H3v-2zM14 19l5-5 2 2-5 5h-2v-2z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Troubleshooting & Repairs</h3>
+            <p class="text-neutral-600 mt-1">Diagnostics, code corrections, outlets/GFCI, circuits not working.</p>
+          </div>
+        </article>
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- remodel icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M4 4h16v4H4V4zm0 6h10v10H4V10zm12 6h4v4h-4v-4z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Remodels & Additions</h3>
+            <p class="text-neutral-600 mt-1">Kitchens, baths, basements, new circuits & inspections.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why" class="bg-white">
+    <div class="container mx-auto px-4 py-16">
+      <h2 class="text-3xl font-extrabold brand-green">Why Choose Us</h2>
+      <p class="text-neutral-600 mt-2 max-w-2xl">We’re picky on purpose. Our goal is simple: do clean, safe work that lasts — go the extra mile for customer satisfaction — and build above the basic National Electrical Code (NEC) minimums whenever it makes your home safer or your system last longer.</p>
+      <div class="mt-8 grid gap-6 grid-auto-fit">
+        <!-- Detail / Perfection -->
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- check-badge -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M12 2l2.39 2.39L17 2l2 2 2-2 1 4-3 3 .61 3.22L22 13l-3 2 .61 3.22L17 20l-2.61 2L12 20l-2.39 2L7 20l-2.61-1.78L5 15l-3-2 3.39-1.78L6 8l-1-4 2 2 2.61-2L12 2zm-1.2 12.8l5.4-5.4-1.4-1.4-4 4-1.6-1.6-1.4 1.4 3 3z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">We sweat the small stuff</h3>
+            <p class="text-neutral-600 mt-1">Level boxes, neat panels, labeled circuits — the kind of tidy work you’ll notice every day.</p>
+          </div>
+        </article>
+        <!-- Above Code -->
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- shield -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M12 2l8 4v6c0 5-3.5 9.74-8 10-4.5-.26-8-5-8-10V6l8-4z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Built safer than code</h3>
+            <p class="text-neutral-600 mt-1">We follow the NEC and go a step further where it adds safety or lifespan — better connections, correct sizing, and clean grounding.</p>
+          </div>
+        </article>
+        <!-- Customer First -->
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- chat -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M4 4h16v10H6l-4 4V4z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Customer-first communication</h3>
+            <p class="text-neutral-600 mt-1">Upfront pricing, clear options, and photos of what we did. No surprises — ever.</p>
+          </div>
+        </article>
+        <!-- Respectful & Tidy -->
+        <article class="p-6 rounded-2xl border border-neutral-200 shadow-sm bg-white flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-xl bg-brand-green/15 flex items-center justify-center">
+            <!-- broom/clock combo-ish -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-[#5DB13D]"><path d="M13 2a9 9 0 1 1-6.36 2.64L3 4l1.5 3L8 5.5 6.36 4.86A8.96 8.96 0 0 1 13 2zm1 5h-2v5l4 2 .9-1.8-2.9-1.45V7z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">On time & tidy</h3>
+            <p class="text-neutral-600 mt-1">We show up when we say, protect floors, and clean up so your place looks better than we found it.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Work Carousel -->
+  <section id="work" class="bg-neutral-50">
+    <div class="container mx-auto px-4 py-16">
+      <h2 class="text-3xl font-extrabold brand-green mb-8">Recent Work</h2>
+      <div class="swiper w-full">
+        <div class="swiper-wrapper">
+          <!-- Slides: add/remove as needed -->
+          <div class="swiper-slide"><img loading="lazy" src="/photos/job1.jpg" alt="Job 1" class="gallery-img" /></div>
+          <div class="swiper-slide"><img loading="lazy" src="/photos/job2.jpg" alt="Job 2" class="gallery-img" /></div>
+          <div class="swiper-slide"><img loading="lazy" src="/photos/job3.jpg" alt="Job 3" class="gallery-img" /></div>
+          <div class="swiper-slide"><img loading="lazy" src="/photos/job4.jpg" alt="Job 4" class="gallery-img" /></div>
+        </div>
+        <!-- Controls -->
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote & Map section (bottom) -->
+  <section id="contact" class="bg-white">
+    <div class="container mx-auto px-4 py-16 grid gap-8 lg:grid-cols-2 items-start">
+      <div class="order-2 lg:order-1">
+        <h2 class="text-3xl font-extrabold brand-green">Request a Quote</h2>
+        <p class="text-neutral-600 mt-2">Tell us a bit about your project and how to reach you.</p>
+        <form action="https://formsubmit.co/savagewiringllc@gmail.com" method="POST" class="mt-8 space-y-4">
+          <input type="hidden" name="_subject" value="New Website Lead" />
+          <div>
+            <label class="block text-sm font-medium text-neutral-700">Name</label>
+            <input required name="name" class="mt-1 w-full rounded-xl border border-neutral-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#5DB13D]" placeholder="Your name" />
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-neutral-700">Phone</label>
+              <input name="phone" class="mt-1 w-full rounded-xl border border-neutral-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#5DB13D]" placeholder="(864) 555-1234" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-neutral-700">Email</label>
+              <input type="email" required name="email" class="mt-1 w-full rounded-xl border border-neutral-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#5DB13D]" placeholder="you@email.com" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-neutral-700">Service Needed</label>
+            <select name="service" class="mt-1 w-full rounded-xl border border-neutral-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#5DB13D]">
+              <option>Service Upgrade</option>
+              <option>Full Home Rewire</option>
+              <option>Security Camera Install</option>
+              <option>Commercial Lighting</option>
+              <option>Back Up Power</option>
+              <option>EV Charger</option>
+              <option>Lighting / Fans</option>
+              <option>Troubleshooting / Repair</option>
+              <option>Remodel / Addition</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-neutral-700">Tell us about the job</label>
+            <textarea required name="message" rows="5" class="mt-1 w-full rounded-xl border border-neutral-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#5DB13D]" placeholder="Brief description"></textarea>
+          </div>
+          <button class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold bg-brand-green text-black shadow hover:opacity-90 transition">Send Message</button>
+          <p class="text-xs text-neutral-500">This form uses FormSubmit.co — no backend required. Replace with your preferred form handler anytime.</p>
+        </form>
+      </div>
+      <div class="order-1 lg:order-2 bg-neutral-50 rounded-2xl border border-neutral-200 p-6">
+        <h3 class="font-bold">Service Area</h3>
+        <p class="text-neutral-700 mt-2">Based in the Upstate of South Carolina. Typical coverage includes Greenville, Greer, Taylors, Mauldin, Simpsonville, and nearby communities.</p>
+        <div class="mt-4 aspect-video w-full overflow-hidden rounded-xl">
+          <iframe title="Greenville Area Map" src="https://www.openstreetmap.org/export/embed.html?bbox=-82.5%2C34.70%2C-82.20%2C34.95&amp;layer=mapnik" class="w-full h-full border-0"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black border-t border-neutral-800 text-white">
+    <div class="container mx-auto px-4 py-10 grid gap-8 sm:grid-cols-2">
+      <div>
+        <img src="/photos/logo.png" alt="Savage Wiring LLC Logo" class="w-40 mb-3" />
+        <p class="text-neutral-400">Licensed & Trusted • Upstate SC</p>
+      </div>
+      <div class="sm:text-right">
+        <p class="font-semibold"><a class="underline" href="tel:+18644011948">(864) 401-1948</a> • <a class="underline" href="mailto:savagewiringllc@gmail.com">savagewiringllc@gmail.com</a></p>
+        <p class="text-neutral-400 mt-1"><a class="underline" href="https://www.facebook.com/p/Savage-Wiring-LLC-61577195072741/" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+    </div>
+    <div class="text-center text-xs text-neutral-500 pb-8">© <span id="year"></span> Savage Wiring LLC. All rights reserved.</div>
+  </footer>
+
+  <!-- Sticky mobile CTA -->
+  <div class="mobile-cta md:hidden bg-black/90 backdrop-blur text-white px-4 py-3 flex items-center justify-between gap-3">
+    <a href="tel:+18644011948" class="flex-1 inline-flex items-center justify-center px-4 py-2 rounded-lg font-semibold bg-brand-green text-black">Call</a>
+    <a href="#contact" class="flex-1 inline-flex items-center justify-center px-4 py-2 rounded-lg font-semibold ring-1 ring-white/20">Get Quote</a>
+  </div>
+
+  <script>
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Swiper init
+    window.addEventListener('load', () => {
+      new Swiper('.swiper', {
+        slidesPerView: 1,
+        spaceBetween: 24,
+        loop: true,
+        autoplay: { delay: 3500, disableOnInteraction: false },
+        breakpoints: {
+          640: { slidesPerView: 1.2 },
+          768: { slidesPerView: 2 },
+          1024: { slidesPerView: 3 }
+        },
+        pagination: { el: '.swiper-pagination', clickable: true },
+        navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' }
+      });
+    });
+  </script>
+</body>
+</html>
